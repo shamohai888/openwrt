@@ -1,5 +1,7 @@
 # 域名关键字匹配
 DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,uringfraud.net
+DOMAIN-SUFFIX,bybitx.global
 
 # IP段匹配
 IP-CIDR,43.160.158.108/32,no-resolve
