@@ -1,20 +1,6 @@
-43.135.121.179
-43.160.158.108
-43.160.158.108
-gcaptcha4.geetest.com
-# 九游
-DOMAIN-SUFFIX,izenny.com
-DOMAIN-SUFFIX,1yuan.sbs
-DOMAIN-SUFFIX,maocf1.top
-DOMAIN-SUFFIX,sevenka.top
-
 # 域名关键字匹配
 DOMAIN-KEYWORD,baidu
 
 # IP段匹配
-IP-CIDR,219.146.1.66/32,no-resolve
-
-# VPS
-IP-CIDR,216.40.86.112/24,no-resolve
-IP-CIDR,38.207.169.210/24,no-resolve
-IP-CIDR,45.151.135.201/24,no-resolve
+IP-CIDR,43.160.158.108/32,no-resolve
+IP-CIDR,43.135.121.179/32,no-resolve
