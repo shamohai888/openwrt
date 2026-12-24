@@ -406,6 +406,7 @@ proxy-groups:
 rules:
 
   - RULE-SET,Mzhu / Domain,国内
+  - RULE-SET,Bybitz / Domain,Crypto
   - RULE-SET,TEST / Domain,Test
   - RULE-SET,Block / Domain,Block  
   - RULE-SET,ChatGPT / Domain,ChatGPT
@@ -425,7 +426,6 @@ rules:
   - RULE-SET,Microsoft / Domain,Microsoft
   - RULE-SET,OKX / Domain,Crypto
   - RULE-SET,Bybit / Domain,Crypto
-  - RULE-SET,Bybit1 / Domain,Crypto
   - RULE-SET,Binance / Domain,Crypto
   - RULE-SET,Youtube / Domain,YouTube
   - RULE-SET,TikTok / Domain,TikTok
@@ -467,7 +467,7 @@ rule-anchor:
   
 rule-providers:
   Mzhu / Domain: {<<: *class, url: "https://gh-proxy.com/raw.githubusercontent.com/shamohai888/openwrt/refs/heads/main/list/Mzhu.list"}
-  Bybit1 / Domain: {<<: *domain, url: "https://gh-proxy.com/raw.githubusercontent.com/shamohai888/openwrt/refs/heads/main/list/Bybit1.list"}
+  Bybitz / Domain: {<<: *domain, url: "https://gh-proxy.com/raw.githubusercontent.com/shamohai888/openwrt/refs/heads/main/list/Bybitz.list"}
   TEST / Domain: {<<: *class, url: "https://gh-proxy.com/raw.githubusercontent.com/liandu2024/clash/refs/heads/main/list/Check.list"}
   ChatGPT / Domain: {<<: *domain, url: "https://gh-proxy.com/github.com/metacubex/meta-rules-dat/raw/refs/heads/meta/geo/geosite/openai.mrs"}
   Claude / Domain: {<<: *class, url: "https://gh-proxy.com/raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Claude/Claude.list"}
